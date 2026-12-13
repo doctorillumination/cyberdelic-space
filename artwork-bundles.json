@@ -610,8 +610,8 @@
     {
       "artwork": "paper-water",
       "path": "artwork-bundles/paper-water.zip",
-      "length": 571204,
-      "sha256": "e316db50ccea52d93f7249d931ae7a305dd600e0eb87e4e77f20e84c46a2581a",
+      "length": 945603,
+      "sha256": "a739b6dd20d1cd7a7c550e398d0fc6e41edcaf840529d7598baf1db4af9368b7",
       "files": [
         {
           "path": "fieldwork-runtime/paper-water/THREE-LICENSE.txt",
@@ -620,18 +620,18 @@
         },
         {
           "path": "fieldwork-runtime/paper-water/index.html",
-          "length": 578133,
-          "sha256": "98a2f70018ca3375428a20b7b27f8a9a9200c3587c92cec7ca74d78f14bd4806"
+          "length": 580114,
+          "sha256": "8952930d64aa4c5e667fe85b0e391303191c0be1bd5bf945966ac4d83aa358bc"
         },
         {
           "path": "fieldworks/images/paper-water.jpg",
-          "length": 17245,
-          "sha256": "dd015cf0cb9609022608479f78ed47c810f1596e3c945aafb1c42d76fd8f9a00"
+          "length": 66340,
+          "sha256": "064e1b0a37312287d945dc16404f9edfda36ee5169454b8c5343e85091ce948c"
         },
         {
           "path": "fieldworks/previews/paper-water.mp4",
-          "length": 404989,
-          "sha256": "0f4d7a3c08135d5dd7b44da3189c4de788b9fc6608df47e0afa35158176bdfb3"
+          "length": 727932,
+          "sha256": "2730fe4412a0dd6d45048dadea47540a5f41dbca78f9ae6b459eb42cade087c8"
         }
       ]
     },

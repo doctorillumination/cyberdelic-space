@@ -157,18 +157,19 @@
       "length": 308787
     },
     {
-      "canvas_width": 960,
-      "canvas_height": 720,
+      "canvas_width": 1280,
+      "canvas_height": 960,
       "kind": "actual browser canvas rendered at fixed time intervals",
-      "source_runtime_sha256": "98a2f70018ca3375428a20b7b27f8a9a9200c3587c92cec7ca74d78f14bd4806",
-      "capture_driver_sha256": "0d3d030567a238d587767ed50c50fc525494ff48b45556ad007426664a153608",
+      "source_runtime_sha256": "8952930d64aa4c5e667fe85b0e391303191c0be1bd5bf945966ac4d83aa358bc",
+      "source_snapshot_sha256": "73b17c66c27e35342b2088ee2309fe9e7089219e444ba19ab4de2fda022aafb8",
+      "raw_sha256": "0963a30b8df8762d358393e2dd5dcb09cfdabecd54154c7647542cf4213bb895",
+      "raw_source": "verification/paper-water-living-ink.mp4",
       "capture_fps": 60,
-      "captured_frames": 510,
-      "warmup_frames": 120,
-      "distinct_png_frames": 510,
-      "frame_sequence_sha256": "b70464f862837a782de2a070be028b51c47908ae4cf2b7c367886e3f4ea2f08d",
-      "last_sampled_simulation_time": 10.15,
-      "loop_method": "one-second end-to-start crossfade",
+      "captured_frames": 990,
+      "distinct_decoded_frames": 990,
+      "warmup_frames": 15,
+      "poster_frame": 60,
+      "loop_method": "First 510 frames with a one-second end-to-start crossfade",
       "camera_recorded": false,
       "encoded_video": {
         "codec": "h264",
@@ -182,9 +183,9 @@
       },
       "slug": "paper-water",
       "path": "paper-water.mp4",
-      "sha256": "0f4d7a3c08135d5dd7b44da3189c4de788b9fc6608df47e0afa35158176bdfb3",
-      "length": 404989,
-      "release_id": "d217ff04e8ed575fbe94863211e51c4ecbef50ff1c92664becdf2278ff86312b"
+      "sha256": "2730fe4412a0dd6d45048dadea47540a5f41dbca78f9ae6b459eb42cade087c8",
+      "length": 727932,
+      "release_id": "df0ae1be659cec9e3b4493d21b4674c743fd711fa9ed9e13d74680d0873506ca"
     },
     {
       "title": "At a Safe Distance",

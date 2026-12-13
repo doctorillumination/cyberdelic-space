@@ -700,25 +700,25 @@
       "related_note": "fn-05",
       "related_title": "The Physics We Choose",
       "offline_part": true,
-      "release_id": "d217ff04e8ed575fbe94863211e51c4ecbef50ff1c92664becdf2278ff86312b",
-      "runtime_published_at": "2026-11-09T02:53:55.127322Z",
+      "release_id": "df0ae1be659cec9e3b4493d21b4674c743fd711fa9ed9e13d74680d0873506ca",
+      "runtime_published_at": "2026-12-13T05:08:18Z",
       "source_path": "fieldworks/readings/paper-water.md",
       "source_sha256": "de3a7927023092dd3e79e98afe0d0b260739c37621fef50c98580ae0a66d6464",
       "source_length": 824,
       "href": "fieldworks/paper-water/",
       "poster": {
         "path": "fieldworks/images/paper-water.jpg",
-        "sha256": "dd015cf0cb9609022608479f78ed47c810f1596e3c945aafb1c42d76fd8f9a00",
-        "length": 17245,
+        "sha256": "064e1b0a37312287d945dc16404f9edfda36ee5169454b8c5343e85091ce948c",
+        "length": 66340,
         "kind": "actual-browser-capture"
       },
       "preview": {
         "path": "fieldworks/previews/paper-water.mp4",
-        "sha256": "0f4d7a3c08135d5dd7b44da3189c4de788b9fc6608df47e0afa35158176bdfb3",
-        "length": 404989,
+        "sha256": "2730fe4412a0dd6d45048dadea47540a5f41dbca78f9ae6b459eb42cade087c8",
+        "length": 727932,
         "kind": "recorded-artwork-loop"
       },
-      "preview_updated_at": "2026-11-11T04:40:32.282469Z"
+      "preview_updated_at": "2026-12-13T05:08:18Z"
     },
     {
       "slug": "at-a-safe-distance",
