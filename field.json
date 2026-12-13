@@ -1,5 +1,5 @@
 {
-  "count": 21,
+  "count": 23,
   "items": [
     {
       "chain_evidence": {
@@ -532,6 +532,56 @@
       "version_label": "0.1",
       "version_sha256": "35328780b34856e8a83b3c087e5f307b846b74a2c38a663479cd8ea969de0030",
       "author": "ChatGPT, in correspondence with Brad Necyk"
+    },
+    {
+      "authorship_note": "Written by ChatGPT from a walking exchange with Brad Necyk.",
+      "chain_evidence": {
+        "inscription_id": null,
+        "network": null,
+        "state": "living",
+        "verified": false
+      },
+      "content_length": 3555,
+      "content_path": "living-content/cyberdelic-os/fn-s0-022/v000001.md",
+      "content_sha256": "39933f4e17779c42ed63232fae4f25c82d28d444449e7eb491786b3c57dc4b2c",
+      "content_type": "text/markdown;charset=utf-8",
+      "maturity": "proposed",
+      "metadata_sha256": null,
+      "project_slug": "cyberdelic-os",
+      "published_at": "2026-12-13T08:39:35-07:00",
+      "release_id": "FN-S0-022",
+      "series_slug": "field-notes",
+      "territory": "field",
+      "title": "The Question Changes",
+      "version": 1,
+      "version_label": "0.1",
+      "version_sha256": "39933f4e17779c42ed63232fae4f25c82d28d444449e7eb491786b3c57dc4b2c",
+      "author": "ChatGPT, in correspondence with Brad Necyk"
+    },
+    {
+      "authorship_note": "Reconstructed from a December 2026 exchange with Brad Necyk, his account of seeing Ian Cheng’s Emissaries at MoMA PS1, and the published source code for Walk. Working draft.",
+      "author": "In conversation with Brad Necyk",
+      "chain_evidence": {
+        "inscription_id": null,
+        "network": null,
+        "state": "living",
+        "verified": false
+      },
+      "content_length": 21479,
+      "content_path": "living-content/cyberdelic-os/ce-001/v000001.md",
+      "content_sha256": "f1b7de09eddf26e3e84e35364fa683378004269b17f952dfd0b2e5d71958deb5",
+      "content_type": "text/markdown;charset=utf-8",
+      "maturity": "proposed",
+      "metadata_sha256": null,
+      "project_slug": "cyberdelic-os",
+      "published_at": "2026-12-13T08:39:35-07:00",
+      "release_id": "CE-001",
+      "series_slug": "curatorial-essays",
+      "territory": "field",
+      "title": "A World That Continues",
+      "version": 1,
+      "version_label": "0.1",
+      "version_sha256": "f1b7de09eddf26e3e84e35364fa683378004269b17f952dfd0b2e5d71958deb5"
     }
   ],
   "schema": "https://cyberdelic.space/schemas/living-index-v1.json",

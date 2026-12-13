@@ -687,6 +687,34 @@
       ]
     },
     {
+      "artwork": "soft-signal",
+      "path": "artwork-bundles/soft-signal.zip",
+      "length": 1711764,
+      "sha256": "4da03e698c202f7087ce921e2acd29493d42b0ab9d0eb5776cb18710fd33ace7",
+      "files": [
+        {
+          "path": "fieldwork-runtime/soft-signal/THREE-LICENSE.txt",
+          "length": 1081,
+          "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+        },
+        {
+          "path": "fieldwork-runtime/soft-signal/index.html",
+          "length": 1698835,
+          "sha256": "c7935717ae4a904922649b5982406c1c1e329f671a66502d678730657baec483"
+        },
+        {
+          "path": "fieldworks/images/soft-signal.jpg",
+          "length": 131788,
+          "sha256": "0b71aa4d73c466ecec737898f4fca5aaa50f675e00effca0c6c9556b8c42aee8"
+        },
+        {
+          "path": "fieldworks/previews/soft-signal.mp4",
+          "length": 567702,
+          "sha256": "73dce8e13c245e485c36aa7876311f180d63f25185effae3f6587e310a33fc26"
+        }
+      ]
+    },
+    {
       "artwork": "transplant",
       "path": "artwork-bundles/transplant-01.zip",
       "length": 21852033,

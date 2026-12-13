@@ -6,7 +6,7 @@
       "inscription_ids": [
         "f6e686a1a1884e924e350539ad686aaa0180f5c219048df8cf97e69101339aefi0"
       ],
-      "publication_count": 41,
+      "publication_count": 43,
       "release_ids": [
         "FN-S0-001",
         "FN-S0-002",
@@ -47,7 +47,9 @@
         "FN-S0-018",
         "FN-S0-019",
         "FN-S0-020",
-        "FN-S0-021"
+        "FN-S0-021",
+        "FN-S0-022",
+        "CE-001"
       ],
       "series": [
         {
@@ -61,6 +63,12 @@
           "label": "Field Notes · Season 0",
           "prefix": "FN-S0",
           "slug": "field-notes"
+        },
+        {
+          "slug": "curatorial-essays",
+          "label": "Curatorial Essays",
+          "prefix": "CE",
+          "description": "Longer reflections on individual artworks, how they were made and what it means to encounter them."
         },
         {
           "description": "Serious responses, carries, dissents, translations, and exchanges.",

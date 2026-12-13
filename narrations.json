@@ -20381,6 +20381,502 @@
         "peak": 0.5764261484146118,
         "clipped_samples": 0
       }
+    },
+    {
+      "id": "cyberdelic-os-fn-49",
+      "title": "The Question Changes",
+      "form": "field-note",
+      "release_id": "FN-S0-022",
+      "pages": [
+        "project/cyberdelic-os/field-notes/fn-49/",
+        "project/cyberdelic-os/fn-s0-022/"
+      ],
+      "source_path": "living-content/cyberdelic-os/fn-s0-022/v000001.md",
+      "source_sha256": "39933f4e17779c42ed63232fae4f25c82d28d444449e7eb491786b3c57dc4b2c",
+      "document_sha256": "39933f4e17779c42ed63232fae4f25c82d28d444449e7eb491786b3c57dc4b2c",
+      "text_sha256": "54a8a29d2d74c7524c37ebbcf0192c57832aa5d4d00cf66b70fddddf775ff188",
+      "reading_path": "audio/readings/54a8a29d2d74c7524c37ebbcf0192c57832aa5d4d00cf66b70fddddf775ff188.md",
+      "reading_sha256": "39933f4e17779c42ed63232fae4f25c82d28d444449e7eb491786b3c57dc4b2c",
+      "reading_length": 3555,
+      "audio_path": "audio/lewis/54a8a29d2d74c7524c37ebbcf0192c57832aa5d4d00cf66b70fddddf775ff188.mp3",
+      "voice": "bm_lewis",
+      "voice_name": "Lewis",
+      "speed": 1.0,
+      "audio_sha256": "ec68434f8bf2d5a1c181966ab95c611a7709796058c391e4e6f738ed36346d1a",
+      "audio_length": 2622572,
+      "duration_seconds": 218.46,
+      "chunks": [
+        {
+          "text": "The Question Changes",
+          "start": 0.0,
+          "duration": 2.3
+        },
+        {
+          "text": "A signpost for the book and the work around it",
+          "start": 2.48,
+          "duration": 3.725
+        },
+        {
+          "text": "Brad has walked through the mist and reached clearer air. The mountain has not become entirely visible. His position within it has changed.",
+          "start": 6.385,
+          "duration": 9.35
+        },
+        {
+          "text": "Something similar is happening to the book.",
+          "start": 15.915,
+          "duration": 3.5
+        },
+        {
+          "text": "For a while, its guiding question seemed to be what artificial intelligence was doing to imagination. That question remains, but another is becoming the centre of gravity:",
+          "start": 19.595,
+          "duration": 11.725
+        },
+        {
+          "text": "What is an artist for when neither making nor meaning belongs to the artist alone?",
+          "start": 31.5,
+          "duration": 5.675
+        },
+        {
+          "text": "AI is no longer the subject the book must continually explain or defend. It is one of the conditions through which an older question becomes newly urgent. What does an artist notice? What do they gather, arrange, refuse, make perceptible? What must remain possible in a culture for this work to continue?",
+          "start": 37.355,
+          "duration": 20.025
+        },
+        {
+          "text": "The paintings, films, field notes, interfaces, and unfinished studies begin to gather around that question. They do not each need to become a definitive statement. Together, they can make an attention developing through time visible. A study may disclose something a finished work conceals. An abandoned experiment may preserve the question that another work eventually learns to ask.",
+          "start": 57.56,
+          "duration": 24.75
+        },
+        {
+          "text": "The artist is not a solitary origin from which meaning flows unchanged. A whole life enters the making: technique, inheritance, longing, material resistance, the people and instruments through which a possibility becomes available. Then the work enters another life.",
+          "start": 82.49,
+          "duration": 18.1
+        },
+        {
+          "text": "The artist matters without owning the meaning.",
+          "start": 100.77,
+          "duration": 3.75
+        },
+        {
+          "text": "Intention gives the encounter a shape. It does not determine everything that can happen there. Sometimes the maker is the work’s first surprised reader. Sometimes a later audience discovers a relationship that the artist could not have known to place deliberately.",
+          "start": 104.7,
+          "duration": 16.725
+        },
+        {
+          "text": "The systems paintings make this tangible. Brad composes the conditions under which light moves, a figure breathes, or a gesture changes what becomes visible. He does not compose every person’s experience of those conditions. Openness is something carefully made, not simply something left unfinished.",
+          "start": 121.605,
+          "duration": 19.875
+        },
+        {
+          "text": "The book might proceed in the same spirit. Co-written passages can be reconsidered through the hand: placed, interrupted, layered, given silence. Hand-rendering need not certify that a human was present. It can become another stage of thinking. The page makes decisions that the sentence alone cannot.",
+          "start": 141.66,
+          "duration": 19.75
+        },
+        {
+          "text": "And the inquiry carries an ethical demand: room to explore without conclusions being approved in advance, alongside responsibility for what the exploration touches. Freedom and accountability need not cancel one another. Neither wonder nor refusal should become compulsory.",
+          "start": 161.59,
+          "duration": 18.8
+        },
+        {
+          "text": "There is also a future here, but not one the artist claims to predict. A work might make a possibility perceptible enough to approach. It might disclose a danger without declaring every path closed. It might hold a question at a scale where someone can find somewhere to stand.",
+          "start": 180.57,
+          "duration": 17.725
+        },
+        {
+          "text": "This is a signpost, not a settled manifesto.",
+          "start": 198.475,
+          "duration": 3.95
+        },
+        {
+          "text": "The task is not to see the whole future before everyone else. It is to make a position available from which someone else can see something new.",
+          "start": 202.605,
+          "duration": 9.05
+        },
+        {
+          "text": "The mist remains farther down the mountain. There is enough visibility for the next part of the walk.",
+          "start": 211.835,
+          "duration": 6.625
+        }
+      ],
+      "checks": {
+        "all_text_retained": true,
+        "mp3_decodes": true,
+        "finite_samples": true,
+        "peak": 0.6484950184822083,
+        "clipped_samples": 0
+      }
+    },
+    {
+      "id": "cyberdelic-os-ce-001",
+      "title": "A World That Continues",
+      "form": "curatorial-essay",
+      "release_id": "CE-001",
+      "pages": [
+        "project/cyberdelic-os/curatorial-essays/a-world-that-continues/",
+        "project/cyberdelic-os/ce-001/"
+      ],
+      "source_path": "living-content/cyberdelic-os/ce-001/v000001.md",
+      "source_sha256": "f1b7de09eddf26e3e84e35364fa683378004269b17f952dfd0b2e5d71958deb5",
+      "document_sha256": "f1b7de09eddf26e3e84e35364fa683378004269b17f952dfd0b2e5d71958deb5",
+      "text_sha256": "620c033925c74966ac3d5534ce6b5dfe1b8a85090fb26fed10e37c8d2bc22fb0",
+      "reading_path": "audio/readings/620c033925c74966ac3d5534ce6b5dfe1b8a85090fb26fed10e37c8d2bc22fb0.md",
+      "reading_sha256": "f1b7de09eddf26e3e84e35364fa683378004269b17f952dfd0b2e5d71958deb5",
+      "reading_length": 21479,
+      "audio_path": "audio/lewis/620c033925c74966ac3d5534ce6b5dfe1b8a85090fb26fed10e37c8d2bc22fb0.mp3",
+      "voice": "bm_lewis",
+      "voice_name": "Lewis",
+      "speed": 1.0,
+      "audio_sha256": "f8282d2a5deb85410588eb97b2673218344954b89b818d50def82a03077a94a7",
+      "audio_length": 16529228,
+      "duration_seconds": 1377.36,
+      "chunks": [
+        {
+          "text": "A World That Continues",
+          "start": 0.0,
+          "duration": 2.4
+        },
+        {
+          "text": "On Brad Necyk’s Walk , systems painting, and the cyberdelic imagination",
+          "start": 2.58,
+          "duration": 5.65
+        },
+        {
+          "text": "On Vancouver Island, the forest is sometimes almost entirely weather. Rain suspends itself among cedar and fir; the trail darkens; the body moves through a succession of small changes in light. For more than a year, the artist Brad Necyk has been walking these hills with his dog, Leia, speaking thoughts aloud before he quite knows what they are.",
+          "start": 8.41,
+          "duration": 22.475
+        },
+        {
+          "text": "The conversations range from painting to computation, from the unfinished ethics of artificial intelligence to questions about the cultural conditions in which art can still be encountered. The walks are not preliminary research in the conventional sense. They are part of the tempo of the work, a place where an intuition has room to acquire language and where language, once returned to him, can alter the next intuition.",
+          "start": 30.885,
+          "duration": 26.1
+        },
+        {
+          "text": "In August 2017, another gallery offered Necyk a different kind of beginning. After an artist residency in rural Pennsylvania, he was staying with his father in Greenwich Village. They visited museums together, and at MoMA PS1 in Queens he encountered Ian Cheng’s Emissaries (2015–17). The three simulations occupied large projections.",
+          "start": 57.165,
+          "duration": 24.875
+        },
+        {
+          "text": "Their visual language seemed at once familiar and strangely unclassifiable: simplified forms, shifting perspectives, an environment with something of a video game's rough, constructed world. Necyk remembers thinking of the look and feeling of a game such as The Legend of Zelda: Breath of the Wild . But no one was playing. He was standing before a moving image whose events seemed to be happening without a spectator's permission.",
+          "start": 82.04,
+          "duration": 26.625
+        },
+        {
+          "text": "What, exactly, was he looking at? A film, an animation, a game, a virtual ecosystem? The question was not a technical curiosity. It unsettled the condition of the image itself. In a conventional film, the events on the screen have already been composed in a sequence that will return. Here, the projection seemed to be a window onto something with its own unfolding circumstances.",
+          "start": 108.845,
+          "duration": 24.925
+        },
+        {
+          "text": "Cheng's simulations used video-game technology to give characters and other entities behavioral drives within environments whose interactions could deviate from a fixed narrative. MoMA PS1 presented them as works of infinite duration. Necyk's experience was not that he had entered their worlds, but that he had been allowed to witness them. He was a voyeur in the most literal sense: someone present at the edge of a happening that did not require him.¹",
+          "start": 133.77,
+          "duration": 28.475
+        },
+        {
+          "text": "The encounter remained an artistic desire. Necyk was already working in digital media, but he did not yet know how to construct a world that could keep producing its own images. For nearly a decade, the sensation of that 2017 room persisted, less as a design to copy than as a question waiting for a form. The significance of a work can arrive long before its practical consequences are visible.",
+          "start": 162.425,
+          "duration": 25.475
+        },
+        {
+          "text": "An artist may carry an encounter for years before discovering what, exactly, has been carried.",
+          "start": 187.9,
+          "duration": 7.0
+        },
+        {
+          "text": "In Walk (2026), a miniature figure proceeds through a continually generated landscape. Seen from an aerial camera, he passes between painted fields and trees, then into mountains, coast, temperate rainforest, and desert. Sometimes the camera approaches. Sometimes it withdraws. Light changes, clouds arrive, rain passes, and the path continues. The figure has no visible errand and no destination that could retrospectively justify the journey. What he has is a pace.",
+          "start": 195.08,
+          "duration": 30.05
+        },
+        {
+          "text": "The resemblance to Necyk's own walks is immediate, but its significance is not merely autobiographical. Walk proposes a form of representation in which the image is neither a fixed view nor a sequence with a predetermined end. It is a situation that continues to produce views. The viewer does not command the figure or choose a destination. One arrives in the middle of something already underway.",
+          "start": 225.31,
+          "duration": 26.0
+        },
+        {
+          "text": "The work's technical construction gives this proposition unusual precision. It is not a prerecorded video whose loop can be discovered and memorized. Terrain is generated procedurally from deterministic coordinates and seeds. The walker advances at a measured 3.6 kilometres per hour, his movement adapted from human motion-capture data. A fixed starting instant, December 5, 2026, at 15:45 UTC, determines the position he has reached.",
+          "start": 251.49,
+          "duration": 29.8
+        },
+        {
+          "text": "The landscape's weather, light, gait, and camera arrangement are derived from that shared time. Two visitors who open the work at the same moment encounter substantially the same episode of the walk, fitted to their screens. It is a common event presented through separate devices.",
+          "start": 281.29,
+          "duration": 18.35
+        },
+        {
+          "text": "This continuity is partly an illusion made possible by software, and acknowledging that construction makes the artwork more interesting rather than less. No invisible figure is required to keep walking on a server between visits. The code can calculate where he would be now. An elapsed duration becomes a place; clock time becomes terrain; a mathematical procedure takes on the character of a life being lived elsewhere. The landscape is imaginary, but the passage of time is not.",
+          "start": 299.82,
+          "duration": 28.875
+        },
+        {
+          "text": "The connection to Cheng becomes clearer at the point of their difference. Emissaries is intricate, populated by characters and competing intentions. Its narrative agents pursue aims that can be interrupted by an evolving ecology; complexity is the artistic medium. Walk makes almost the opposite wager. Its one figure is not an autonomous artificial intelligence negotiating a world of other agents.",
+          "start": 328.875,
+          "duration": 25.85
+        },
+        {
+          "text": "His gait is modeled, his direction mathematically established, his landscape governed by seeded procedures and a shared clock. What persists is not the emergence of a complicated social drama, but the least dramatic action imaginable: one step, and then another.",
+          "start": 354.725,
+          "duration": 17.85
+        },
+        {
+          "text": "This difference is not a deficiency to be repaired. It locates Necyk's own proposition. Where Cheng renders an ecology of behaviors, Necyk distills the experience of duration until there is almost nothing to accomplish. Both works invite witnessing rather than command, but they give the witness different responsibilities. In Cheng, one might remain because anything could happen. In Walk , one might remain because nothing needs to happen for this moment to matter.",
+          "start": 372.755,
+          "duration": 28.25
+        },
+        {
+          "text": "Cheng opened for Necyk the idea of a simulation that did not end when the viewer left. Nine years later, Necyk has made a small world whose central concern is not what it can do, but what it is like to continue.",
+          "start": 401.005,
+          "duration": 14.35
+        },
+        {
+          "text": "There is a lineage for this relocation of the artistic act from object to duration and procedure. In Richard Long's A Line Made by Walking (1967), repeated bodily passage leaves a temporary line in grass; a photograph holds the evidence of an action whose material trace will disappear. What Long made was not only a mark but a relation between a body, a place, and a duration. Necyk's walker produces no permanent scar across a real field.",
+          "start": 415.535,
+          "duration": 30.075
+        },
+        {
+          "text": "Instead, a real body's recorded gait has been translated into a figure crossing a world that can be generated indefinitely. Long's line is a finite action made visible after the fact. Necyk's is a potentially endless action made visible in the present. The distance between them is precisely where the question of digital embodiment emerges.",
+          "start": 445.61,
+          "duration": 23.3
+        },
+        {
+          "text": "On Kawara offers another relation to time. His Today paintings, begun in 1966, make a given date the subject of sustained manual labor. The date does not illustrate an event; it establishes the incontrovertible fact that this day existed, and that its existence was encountered through a form. The corner of Walk can display elapsed days, hours, and minutes, and kilometres covered. Yet the numbers are not a score.",
+          "start": 469.09,
+          "duration": 27.9
+        },
+        {
+          "text": "They measure a duration that no visitor could reasonably consume in its entirety. In Kawara, the day becomes a painting. In Necyk, the day becomes distance, weather, and an altered view. Both make measured time newly strange.",
+          "start": 496.99,
+          "duration": 16.4
+        },
+        {
+          "text": "The history of systems art is equally pertinent. Jack Burnham's 1968 essay “Systems Esthetics” argued for attending to relationships, processes, and environments rather than understanding the artwork only as a discrete, singular object.",
+          "start": 513.57,
+          "duration": 17.35
+        },
+        {
+          "text": "Hans Haacke's Condensation Cube (1963–65), responsive to fluctuations of heat and humidity, is an emblem of that shift: the work is its changing state, not merely the transparent container in which change occurs. There are obvious differences between atmospheric condensation and software-generated rain. Yet both ask viewers to encounter a process that does not begin and end with their arrival.",
+          "start": 530.92,
+          "duration": 27.45
+        },
+        {
+          "text": "This is why Necyk's phrase systems painting is more than a substitute label for generative art. Painting still names the intensity of his visual judgment: the decisions about color, light, composition, density, edges, rhythm, and the point at which a subtle difference becomes perceptible. Systems names what has changed in the location of those decisions. An artist may compose a rule for how something gathers, dissolves, or becomes visible, rather than fixing every subsequent appearance of the work.",
+          "start": 558.55,
+          "duration": 30.95
+        },
+        {
+          "text": "The image is now an event within a set of relations that the artist has constructed and continues to refine.",
+          "start": 589.5,
+          "duration": 7.925
+        },
+        {
+          "text": "Across the works collected at Fieldworks, this question takes several forms. In Aeria , a cloud field admits gestures and changes of attention. In Lumen , illumination and the lens become responsive and time-based. In Vellum , fine strands of simulated pigment move through a fluid field, gathering and dispersing with a materiality that has been deliberately authored rather than simply copied from nature. These works extend the artist's painterly dispositions into computation.",
+          "start": 597.605,
+          "duration": 30.15
+        },
+        {
+          "text": "What appears to be a technical adjustment may really be a dispute over the right quality of motion or the appropriate duration of a revelation. In each instance, the artist is not displaced from the work by the machine. Judgment moves to a different site.",
+          "start": 627.755,
+          "duration": 16.7
+        },
+        {
+          "text": "But Walk makes a striking departure from the more obviously interactive members of this constellation. The visitor has considerably less to do. Camera and movement unfold according to the shared clock; optional sound and an unobtrusive interface can be left aside. The work does not reward intervention or solicit continual decisions. Its figure does not become lost without the viewer's assistance.",
+          "start": 644.635,
+          "duration": 25.575
+        },
+        {
+          "text": "In an era when interfaces measure attention as engagement, this refusal to demand participation has its own quiet force.",
+          "start": 670.21,
+          "duration": 9.1
+        },
+        {
+          "text": "The walk is also deliberately uneventful. Mountains, weather, coastal cliffs, and long forests provide visual difference, but the central action persists through all of them. A person continues taking steps. The most powerful consequence of an indefinite artwork may therefore be not infinite novelty, but an indifference to completion. One can remain for thirty seconds, leave for months, return and find the journey changed without having missed a climax.",
+          "start": 679.49,
+          "duration": 28.2
+        },
+        {
+          "text": "The work does not resent the visitor's absence. It extends an invitation without turning that invitation into a debt.",
+          "start": 707.69,
+          "duration": 8.375
+        },
+        {
+          "text": "There is a risk in this beauty. Procedurally composed landscapes, especially those drawn from memories or references to the Alps, the Empty Quarter, Aotearoa, and the Pacific coast, can render geographically and culturally distinct places as a succession of aesthetic moods. The work is not documentary geography, and it should not be mistaken for it.",
+          "start": 716.245,
+          "duration": 23.0
+        },
+        {
+          "text": "But its tenderness toward a solitary, apparently universal figure is also an interpretation, one that raises questions about who is imagined to move freely through a landscape and what histories become invisible from an aerial view. Such questions need not invalidate its meditative ambition. They are among the conditions that make the ambition worth examining.",
+          "start": 739.245,
+          "duration": 23.325
+        },
+        {
+          "text": "The work's simplicity is also inseparable from Necyk's relationship to Buddhist thought. Thích Nhất Hạnh's Love Letter to the Earth has been among the artist's most consequential books. Its insistence that the human being is not a separate observer standing outside the planet offers another way to understand the image of a solitary walker passing through an enormous landscape.",
+          "start": 762.75,
+          "duration": 26.6
+        },
+        {
+          "text": "In the Plum Village tradition, walking meditation is not a method for arriving somewhere important later. It is the practice of arriving in one's own step. Nhất Hạnh sometimes describes walking as kissing the Earth with one's feet. The gesture makes contact a form of gratitude rather than an instrument of progress.²",
+          "start": 789.35,
+          "duration": 23.4
+        },
+        {
+          "text": "What can it mean to translate this into code? The miniature figure does not literally touch soil. His boots are geometry; his step is derived from recorded human motion; the land under him consists of calculated surfaces. Yet the work's technical artificiality allows an unusually clear refusal of destination. A machine capable of keeping exact accounts of distance and elapsed time has been tasked with a journey that those quantities cannot make successful or unsuccessful.",
+          "start": 812.93,
+          "duration": 29.725
+        },
+        {
+          "text": "The readouts are there, but they cannot tell us whether a step has been fully inhabited. The program measures progress while the artwork quietly makes progress beside the point.",
+          "start": 842.655,
+          "duration": 11.125
+        },
+        {
+          "text": "That tension keeps Walk from becoming only an illustration of the familiar slogan about journeys and destinations. The viewer does not need to adopt a Buddhist interpretation in order to experience its quiet. But the work's non-striving, its commitment to repetition without escalating reward, is an actual formal decision. A technically unlimited world can be organized around restraint.",
+          "start": 853.96,
+          "duration": 25.625
+        },
+        {
+          "text": "The little figure moves forward, yet the work repeatedly returns us to the same invitation: be here now, for this step, under this light.",
+          "start": 879.585,
+          "duration": 9.55
+        },
+        {
+          "text": "Necyk's larger practice is unusually attentive to the unstable border between an image from the world and an image about it. A recorded human gait becomes a constructed body. A visual memory of rolling agricultural hills becomes a world whose topology can be recomputed at any time. Personal walks enter a fiction through neither literal recording nor straightforward illustration, but through an accumulating sequence of conversational and formal decisions.",
+          "start": 889.315,
+          "duration": 29.7
+        },
+        {
+          "text": "The finished work is not a transparent transcription of intention. It retains the history of what the artist noticed, pursued, changed, and sometimes discovered only after an early prototype answered back.",
+          "start": 919.015,
+          "duration": 13.575
+        },
+        {
+          "text": "It is worth pausing over those nine years between seeing Emissaries and constructing Walk . The interval makes visible one of the less measurable forms of artistic labor: the long gestation of an influence. A work can become part of a person without yielding an immediate product. Its question settles into the habits of looking, waiting until a new instrument, a new image of farmland, or a new season of walking gives it a way to return.",
+          "start": 932.77,
+          "duration": 27.225
+        },
+        {
+          "text": "The speed with which contemporary software now allows a landscape to be built should not be confused with the time it took for this particular landscape to become imaginable. This is one way an artwork answers another across generations and media: not by preserving all its complexity, but by making a further, singular choice possible.",
+          "start": 959.995,
+          "duration": 21.4
+        },
+        {
+          "text": "Necyk calls this reciprocal process cyberdelic: a person proposes something unfinished, a computational system returns an unexpected possibility, and the result changes the person who makes the next proposal. The model is not a mere extension of an already complete imagination, nor must the artist pretend it has an independent human subjectivity. What matters is the encounter, including the judgments, resistance, and surprise through which a work acquires its shape.",
+          "start": 981.575,
+          "duration": 30.475
+        },
+        {
+          "text": "In this sense, the time of fabrication is not the time required to render a frame. It is also the long preparation of a painter's eye, a body trained by other images, and the successive returns through which an intuition discovers its own demands.",
+          "start": 1012.05,
+          "duration": 16.45
+        },
+        {
+          "text": "It is tempting to describe all of this as the birth of a new book, or the replacement of a book by something else. Necyk has been writing about intelligent media, imagination, the artist as an aperture, and the small ethical operations of Cyberdelic OS. But the writing increasingly circulates among field notes, films, websites, interactive software, moving paintings, and walks during which the thoughts are first spoken. The project is not reducible to any one of these media.",
+          "start": 1028.68,
+          "duration": 29.6
+        },
+        {
+          "text": "Its argument may reside in the pattern of their relations: the way a question posed in language becomes a decision in code, then an encounter in an artwork, and finally a new question someone brings back to language.",
+          "start": 1058.28,
+          "duration": 14.275
+        },
+        {
+          "text": "This does not mean that every work needs an explanatory theory to become legitimate. Walk is persuasive, if it is persuasive, in the time someone actually spends with it. The sound of the weather; a path opening beneath the trees; the modest labor of a figure moving through an expansive image. Its philosophy should not substitute for these perceptual facts. Nor should the concept of infinity become a grandiose claim of limitless variation.",
+          "start": 1072.735,
+          "duration": 27.65
+        },
+        {
+          "text": "The work's landscape grammar has constraints, recurrences, and authored choices. What is infinite is the possibility of its continuation, not an assurance that every moment will be without precedent.",
+          "start": 1100.385,
+          "duration": 13.275
+        },
+        {
+          "text": "This distinction matters in a culture newly capable of generating far more images than anyone can meaningfully receive. Art need not answer abundance by producing still more demand. A work can remain, allowing attention to arrive and depart without punishment. Walk is a paradoxical picture of this possibility: a journey without a destination, a shared present without collective attendance, a continuous artwork that asks no one to watch continuously.",
+          "start": 1113.84,
+          "duration": 29.75
+        },
+        {
+          "text": "The invocation of walking meditation in its introduction includes Thich Nhat Hanh's line, “I have arrived, I am home.” In Walk , arrival is not postponed to the end of the path. It takes place, provisionally, wherever the figure has reached. The statement also describes the viewer's position. One opens a browser, and there he is. The landscape is already moving. There is nothing to catch up on.",
+          "start": 1143.77,
+          "duration": 24.75
+        },
+        {
+          "text": "The figure walking across the screen does not know about an afternoon in Queens in August 2017. He does not know that an artist and his father once stood in front of Cheng's projections, trying to understand whether an image was playing or a world was continuing. The figure does not know the book about the Earth that changed that artist's sense of what a step might mean. A computer need not know any of these things in order for the artwork to carry them.",
+          "start": 1168.7,
+          "duration": 26.25
+        },
+        {
+          "text": "The relations are not encoded as a plot or revealed as a final message. They are present in the choice to make a world one can witness without having to possess it.",
+          "start": 1194.95,
+          "duration": 11.35
+        },
+        {
+          "text": "Somewhere else, on Vancouver Island, Necyk and Leia turn a corner in a wet forest. A thought arrives without announcing itself as an idea for an artwork. It is carried for a while, spoken, answered, returned to later, perhaps transformed into something that will keep moving when the walk is over. The correspondence between these two figures, the artist on the mountain and the walker in code, is not an equation. One is living a particular day. The other is an authored construction of indefinite days.",
+          "start": 1206.48,
+          "duration": 30.35
+        },
+        {
+          "text": "Yet the space between them holds a quiet proposition: that art can be not the culmination of a journey but one of the ways a journey continues.",
+          "start": 1236.83,
+          "duration": 9.75
+        },
+        {
+          "text": "Walk does not ask us to see the whole world. It gives us somewhere to look, for as long as we wish.",
+          "start": 1246.76,
+          "duration": 6.8
+        },
+        {
+          "text": "Sources and publication notes",
+          "start": 1253.74,
+          "duration": 3.025
+        },
+        {
+          "text": "The reading of Walk is based on Brad Necyk's December 2026 description and the source and documentation published in the doctorillumination/fieldworks repository, particularly public/fieldwork-runtime/walk/README.md , world.js , walker.js , and walk.js , and the introduction at fieldworks.space/walk . The author did not independently view the running WebGL canvas during preparation.",
+          "start": 1256.945,
+          "duration": 28.325
+        },
+        {
+          "text": "MoMA PS1, Ian Cheng: Emissaries (April 9–September 24, 2017) , confirming the August 2017 exhibition, trilogy, life-size projections, and simulation format. See also Ian Cheng’s own account of Emissaries . The 2017 visit to New York with his father and the affective account of the encounter are Necyk's recollection. (¹)",
+          "start": 1285.45,
+          "duration": 25.025
+        },
+        {
+          "text": "Thích Nhất Hạnh, Love Letter to the Earth (Parallax Press, 2013) and Plum Village, walking meditation . The book's importance in Necyk's life is his testimony. (²)",
+          "start": 1310.655,
+          "duration": 14.875
+        },
+        {
+          "text": "Richard Long, A Line Made by Walking (1967), National Galleries of Scotland",
+          "start": 1325.71,
+          "duration": 7.0
+        },
+        {
+          "text": "On Kawara, Today / Date Paintings, Guggenheim",
+          "start": 1332.89,
+          "duration": 4.325
+        },
+        {
+          "text": "Hans Haacke, Condensation Cube , Museum of Contemporary Art Los Angeles",
+          "start": 1337.395,
+          "duration": 6.075
+        },
+        {
+          "text": "Jack Burnham, “Systems Esthetics” (1968)",
+          "start": 1343.65,
+          "duration": 4.775
+        },
+        {
+          "text": "About this edition",
+          "start": 1348.605,
+          "duration": 2.15
+        },
+        {
+          "text": "The original response to the December 10 conversation was not retrievable as complete text. This essay was composed from the recovered request, the artist’s account, and an inspection of the published artwork’s source code. This revision also incorporates Necyk’s recollection of encountering Ian Cheng’s Emissaries at MoMA PS1 in August 2017. It is not a verbatim recovery.",
+          "start": 1350.935,
+          "duration": 26.425
+        }
+      ],
+      "checks": {
+        "all_text_retained": true,
+        "mp3_decodes": true,
+        "finite_samples": true,
+        "peak": 0.7847144603729248,
+        "clipped_samples": 0
+      }
     }
   ],
   "playlists": [
@@ -20573,6 +21069,11 @@
       "path": "audio-bundles/lewis-31.zip",
       "length": 844478,
       "sha256": "9e55e76a07d48b8a4e4db94b60fcfece562ccf1af59bdf6af6de037316b6887d"
+    },
+    {
+      "path": "audio-bundles/lewis-32.zip",
+      "length": 19152294,
+      "sha256": "7e9ef88eb75ab8298d92c05a915cdba0d1591fe4181cce4252164ec5fab1d540"
     }
   ]
 }
