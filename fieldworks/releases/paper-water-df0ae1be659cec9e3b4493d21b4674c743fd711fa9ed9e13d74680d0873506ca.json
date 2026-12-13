@@ -1,0 +1,159 @@
+{
+  "schema": "cyberdelic.space/fieldwork-release-v1",
+  "slug": "paper-water",
+  "edition": "living-ink-pond",
+  "published_at": "2026-12-13T05:08:18Z",
+  "source_record": {
+    "slug": "paper-water",
+    "project": "paper-water",
+    "repository": "https://github.com/doctorillumination/chinese-ink",
+    "revision": "d5f919a160df110eabd6b8f151ffc35a0730eab4",
+    "edition": "living-ink-pond",
+    "source_version": "0.18.0",
+    "source_subdirectory": ".",
+    "source_files": [
+      {
+        "path": "tools/build.mjs",
+        "sha256": "023204e8c5c77fed468eb0fcc367bb056a09a801b3dfae28fa2806ba48007c00"
+      },
+      {
+        "path": "package.json",
+        "sha256": "440e8aa40e654c33105129967e15162d1e1c710f880bd27e70cdc9ef44a1c6a2"
+      },
+      {
+        "path": "index.html",
+        "sha256": "8952930d64aa4c5e667fe85b0e391303191c0be1bd5bf945966ac4d83aa358bc"
+      },
+      {
+        "path": "src/app.mjs",
+        "sha256": "81df8f01e20ea396b729fd6fac19682767f903df025dcc7e35760df15512463c"
+      },
+      {
+        "path": "src/bite-feedback.mjs",
+        "sha256": "14ef747f6ec4e7ac11c356068df9552d8259282209c9723c811f585f27b697ba"
+      },
+      {
+        "path": "src/fish.mjs",
+        "sha256": "1a065b64589a305d963bd675bb282b89184711492d5c11483f0c710d323ed11d"
+      },
+      {
+        "path": "src/ink-garden.mjs",
+        "sha256": "c987d7c626b43816a4e2fdd31b57d484a8eaf35487dccad1ceae2778885dec0d"
+      },
+      {
+        "path": "src/ink-material.mjs",
+        "sha256": "939a164b6019e34a2e807817fd64f54b2988ccdb877f98afd99457f762aeb12e"
+      },
+      {
+        "path": "src/ink-renderer.mjs",
+        "sha256": "dce42068f1685275a9fd40f51c7cbed1342185f7a0692a122f138fb61f42cce7"
+      },
+      {
+        "path": "src/pond-life.mjs",
+        "sha256": "7f05d7469f4463e8a4b244a4e122e4593795610852e2a8e40313b18b73ec1e97"
+      },
+      {
+        "path": "src/rhythm.mjs",
+        "sha256": "4e53d19e271c7f52a3650ac2f0da68c0b7482653c746c540d98370a8da518684"
+      },
+      {
+        "path": "src/school.mjs",
+        "sha256": "fc68840c348f6d87c03b0a23e0590a9bbe6e6d44d57602196010db4a93a87d4d"
+      },
+      {
+        "path": "src/shell.html",
+        "sha256": "d671f3c8930c85afe83184be18f3955cdb72d756599fafc5f2a91e92fc3f651d"
+      },
+      {
+        "path": "src/simulation-math.mjs",
+        "sha256": "a3a5b661924b23ebcef132d3f7c6ab780aeaee8799b3989e4a3e332e1fab5bc7"
+      },
+      {
+        "path": "src/simulation.mjs",
+        "sha256": "83049146821467150bb2ffd9b60d54136cc4103db4172f7dc55ba4cea330e32d"
+      },
+      {
+        "path": "src/style.css",
+        "sha256": "f940b6c09ae935aa4c425535a9a2a97c792cde4f7355ea02b309a40b11b495f5"
+      },
+      {
+        "path": "src/water.mjs",
+        "sha256": "6b26d168cc5ba05bb6694808e6037fcc9ee3d3f03680987eaff8b6259ba1d58a"
+      },
+      {
+        "path": "vendor/THREE-LICENSE.txt",
+        "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+      },
+      {
+        "path": "vendor/three.core.js",
+        "sha256": "eb077d2417f61d3e6d9264c317cabc4ea35769ed6b0ab533067292a550784c20"
+      },
+      {
+        "path": "vendor/three.module.js",
+        "sha256": "c8211c69345d2e9949dc7a8ac969380497aa0600a5a8ac6a459c8cd02dd9cb8a"
+      }
+    ],
+    "packaged_files": [
+      {
+        "path": "index.html",
+        "sha256": "8952930d64aa4c5e667fe85b0e391303191c0be1bd5bf945966ac4d83aa358bc"
+      },
+      {
+        "path": "THREE-LICENSE.txt",
+        "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
+      }
+    ],
+    "adaptations": "Exact self-contained Paper Water runtime. Host presentation keeps the artwork full size with no visible text or controls. The optional introduction is reached from the gallery or with I. Three.js licence retained."
+  },
+  "files": [
+    {
+      "path": "runtime/index.html",
+      "sha256": "8952930d64aa4c5e667fe85b0e391303191c0be1bd5bf945966ac4d83aa358bc",
+      "length": 580114
+    },
+    {
+      "path": "runtime/THREE-LICENSE.txt",
+      "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601",
+      "length": 1081
+    },
+    {
+      "path": "poster.jpg",
+      "sha256": "064e1b0a37312287d945dc16404f9edfda36ee5169454b8c5343e85091ce948c",
+      "length": 66340
+    },
+    {
+      "path": "preview.mp4",
+      "sha256": "2730fe4412a0dd6d45048dadea47540a5f41dbca78f9ae6b459eb42cade087c8",
+      "length": 727932
+    }
+  ],
+  "capture": {
+    "canvas_width": 1280,
+    "canvas_height": 960,
+    "kind": "actual browser canvas rendered at fixed time intervals",
+    "source_runtime_sha256": "8952930d64aa4c5e667fe85b0e391303191c0be1bd5bf945966ac4d83aa358bc",
+    "source_snapshot_sha256": "73b17c66c27e35342b2088ee2309fe9e7089219e444ba19ab4de2fda022aafb8",
+    "raw_sha256": "0963a30b8df8762d358393e2dd5dcb09cfdabecd54154c7647542cf4213bb895",
+    "raw_source": "verification/paper-water-living-ink.mp4",
+    "capture_fps": 60,
+    "captured_frames": 990,
+    "distinct_decoded_frames": 990,
+    "warmup_frames": 15,
+    "poster_frame": 60,
+    "loop_method": "First 510 frames with a one-second end-to-start crossfade",
+    "camera_recorded": false,
+    "encoded_video": {
+      "codec": "h264",
+      "width": 960,
+      "height": 720,
+      "fps": 60,
+      "streams": 1,
+      "duration": 7.5,
+      "frames": 450,
+      "distinct_decoded_frames": 450
+    }
+  },
+  "release_id": "df0ae1be659cec9e3b4493d21b4674c743fd711fa9ed9e13d74680d0873506ca",
+  "supersedes": "d217ff04e8ed575fbe94863211e51c4ecbef50ff1c92664becdf2278ff86312b",
+  "change": "runtime-poster-and-preview"
+}

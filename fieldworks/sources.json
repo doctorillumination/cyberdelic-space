@@ -7858,9 +7858,9 @@
       "slug": "paper-water",
       "project": "paper-water",
       "repository": "https://github.com/doctorillumination/chinese-ink",
-      "revision": "5d64233fb7d398e7d74a74d8b0b5a24e90a02f59",
+      "revision": "d5f919a160df110eabd6b8f151ffc35a0730eab4",
       "edition": "living-ink-pond",
-      "source_version": "0.17.0",
+      "source_version": "0.18.0",
       "source_subdirectory": ".",
       "source_files": [
         {
@@ -7869,15 +7869,15 @@
         },
         {
           "path": "package.json",
-          "sha256": "6ce805677d76c11940f81fde3a98cf97a8a59365746bd503841cf87233505451"
+          "sha256": "440e8aa40e654c33105129967e15162d1e1c710f880bd27e70cdc9ef44a1c6a2"
         },
         {
           "path": "index.html",
-          "sha256": "98a2f70018ca3375428a20b7b27f8a9a9200c3587c92cec7ca74d78f14bd4806"
+          "sha256": "8952930d64aa4c5e667fe85b0e391303191c0be1bd5bf945966ac4d83aa358bc"
         },
         {
           "path": "src/app.mjs",
-          "sha256": "80ca9a9aba04009b9885ca45f501b5ef9e69ee4ac1732f7af25e2dce1f2a8ae5"
+          "sha256": "81df8f01e20ea396b729fd6fac19682767f903df025dcc7e35760df15512463c"
         },
         {
           "path": "src/bite-feedback.mjs",
@@ -7885,19 +7885,19 @@
         },
         {
           "path": "src/fish.mjs",
-          "sha256": "ba06f224f5204a9b0c0982ca1481b99670be1ad7496ef98ded29dad060f8f926"
+          "sha256": "1a065b64589a305d963bd675bb282b89184711492d5c11483f0c710d323ed11d"
         },
         {
           "path": "src/ink-garden.mjs",
-          "sha256": "a1fead7821d56427de8b1c41d49cc6139fda7c10b59a3b2b77773b4a2abba8bf"
+          "sha256": "c987d7c626b43816a4e2fdd31b57d484a8eaf35487dccad1ceae2778885dec0d"
         },
         {
           "path": "src/ink-material.mjs",
-          "sha256": "90b29cd93ae45bfdea3bbbe0fac9192b870c087fd4cb2e108692bc66dfd8f20b"
+          "sha256": "939a164b6019e34a2e807817fd64f54b2988ccdb877f98afd99457f762aeb12e"
         },
         {
           "path": "src/ink-renderer.mjs",
-          "sha256": "3308b2ec38b1af2f6ca6984798987ec4d6714c615cf76e827b87b16853dd250a"
+          "sha256": "dce42068f1685275a9fd40f51c7cbed1342185f7a0692a122f138fb61f42cce7"
         },
         {
           "path": "src/pond-life.mjs",
@@ -7929,7 +7929,7 @@
         },
         {
           "path": "src/water.mjs",
-          "sha256": "94d46957156a57a0f6b5e2d8661e3993e13751844b5ba6bad012b6bf47cb7598"
+          "sha256": "6b26d168cc5ba05bb6694808e6037fcc9ee3d3f03680987eaff8b6259ba1d58a"
         },
         {
           "path": "vendor/THREE-LICENSE.txt",
@@ -7947,14 +7947,15 @@
       "packaged_files": [
         {
           "path": "index.html",
-          "sha256": "98a2f70018ca3375428a20b7b27f8a9a9200c3587c92cec7ca74d78f14bd4806"
+          "sha256": "8952930d64aa4c5e667fe85b0e391303191c0be1bd5bf945966ac4d83aa358bc"
         },
         {
           "path": "THREE-LICENSE.txt",
           "sha256": "bfe119ea4fd413f5f7ca3fcd63adb0c4a073ed39daa2fe7d3e6b769e21272601"
         }
       ],
-      "adaptations": "Exact self-contained Paper Water runtime. Host presentation keeps the artwork full size with no visible text or controls. The optional introduction is reached from the gallery or with I. Three.js licence retained."
+      "adaptations": "Exact self-contained Paper Water runtime. Host presentation keeps the artwork full size with no visible text or controls. The optional introduction is reached from the gallery or with I. Three.js licence retained.",
+      "release_id": "df0ae1be659cec9e3b4493d21b4674c743fd711fa9ed9e13d74680d0873506ca"
     },
     {
       "slug": "at-a-safe-distance",
