@@ -1655,6 +1655,53 @@
       ],
       "excerpt": "After Jeff Wall’s Picture for Women, two figures hold a pose while the light ebbs and returns. Lean a little into the room.",
       "rationale": "Published in Fieldworks at the artist’s request."
+    },
+    {
+      "id": "cyberdelic-os-fn-49",
+      "release_id": "FN-S0-022",
+      "label": "FN-49 · PROPOSED",
+      "title": "The Question Changes",
+      "href": "project/cyberdelic-os/field-notes/fn-49/",
+      "author": "ChatGPT, in correspondence with Brad Necyk",
+      "date": "2026-12-13",
+      "form": "field-note",
+      "excerpt": "On Cobble Hill Mountain with Leia, the question guiding the book changes. What is an artist for when neither making nor meaning belongs to the artist alone?",
+      "themes": [
+        "art",
+        "imagination",
+        "attention",
+        "agency",
+        "authorship",
+        "artificial-intelligence",
+        "ethics"
+      ],
+      "register": "field-meditation",
+      "rationale": "A walking exchange about the book, systems painting and hand-rendered pages asks how much of an encounter the artist can shape and what a reader brings to it."
+    },
+    {
+      "id": "cyberdelic-os-ce-001",
+      "form": "curatorial-essay",
+      "href": "project/cyberdelic-os/curatorial-essays/a-world-that-continues/",
+      "label": "CE-001 · DRAFT",
+      "publication_state": "living",
+      "narration_required": true,
+      "title": "A World That Continues",
+      "author": "In conversation with Brad Necyk",
+      "release_id": "CE-001",
+      "date": "2026-12-13",
+      "excerpt": "In Brad Necyk’s Walk, a figure crosses a landscape that keeps changing while we are away. What does it mean to witness a world that continues without us?",
+      "themes": [
+        "art",
+        "time",
+        "attention",
+        "embodiment",
+        "memory",
+        "software",
+        "imagination",
+        "painting"
+      ],
+      "register": "essay",
+      "rationale": "A reading of Walk and systems painting connects Ian Cheng’s Emissaries at MoMA PS1 with Richard Long, On Kawara, Hans Haacke, Jack Burnham, Thích Nhất Hạnh and walking meditation. The artist’s walks with Leia on Vancouver Island return as a question about duration and looking."
     }
   ]
 }

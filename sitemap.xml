@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://cyberdelic.space/</loc><lastmod>2026-10-09</lastmod></url>
-  <url><loc>https://cyberdelic.space/projects/</loc><lastmod>2026-10-09</lastmod></url>
+  <url><loc>https://cyberdelic.space/projects/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://cyberdelic.space/ledger/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://cyberdelic.space/work/8d51e2afdf8a29d0dae0dd1abfff3f90267cc8327efd0f5502914ccf3eab177fi0/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://cyberdelic.space/work/f6e686a1a1884e924e350539ad686aaa0180f5c219048df8cf97e69101339aefi0/</loc><lastmod>2026-10-09</lastmod></url>
@@ -36,9 +36,9 @@
   <url><loc>https://cyberdelic.space/mirror/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://cyberdelic.space/privacy/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://cyberdelic.space/verify/</loc><lastmod>2026-10-09</lastmod></url>
-  <url><loc>https://cyberdelic.space/project/cyberdelic-os/</loc><lastmod>2026-10-09</lastmod></url>
+  <url><loc>https://cyberdelic.space/project/cyberdelic-os/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://cyberdelic.space/project/psychedelic-puppet-show/</loc><lastmod>2026-10-09</lastmod></url>
-  <url><loc>https://cyberdelic.space/project/cyberdelic-os/field-notes/</loc><lastmod>2026-10-09</lastmod></url>
+  <url><loc>https://cyberdelic.space/project/cyberdelic-os/field-notes/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://cyberdelic.space/project/cyberdelic-os/fn-s0-001/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://cyberdelic.space/project/cyberdelic-os/fn-s0-002/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://cyberdelic.space/project/cyberdelic-os/fn-s0-003/</loc><lastmod>2026-10-09</lastmod></url>
@@ -165,7 +165,7 @@
   <url><loc>https://cyberdelic.space/project/cyberdelic-os/fn-s0-018/</loc><lastmod>2026-10-10</lastmod></url>
   <url><loc>https://cyberdelic.space/project/cyberdelic-os/field-notes/fn-46/</loc><lastmod>2026-10-16</lastmod></url>
   <url><loc>https://cyberdelic.space/project/cyberdelic-os/fn-s0-019/</loc><lastmod>2026-10-16</lastmod></url>
-<url><loc>https://cyberdelic.space/fieldworks/</loc></url>
+<url><loc>https://cyberdelic.space/fieldworks/</loc><lastmod>2026-12-13</lastmod></url>
 <url><loc>https://cyberdelic.space/fieldworks/undra/</loc></url>
 <url><loc>https://cyberdelic.space/fieldworks/opalia/</loc></url>
 <url><loc>https://cyberdelic.space/fieldworks/aeria/</loc></url>
@@ -185,4 +185,8 @@
 <url><loc>https://cyberdelic.space/fieldworks/at-a-safe-distance/</loc></url>
 <url><loc>https://cyberdelic.space/fieldworks/small-weather/</loc></url>
 <url><loc>https://cyberdelic.space/fieldworks/workshop/</loc></url>
+  <url><loc>https://cyberdelic.space/project/cyberdelic-os/field-notes/fn-49/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://cyberdelic.space/project/cyberdelic-os/fn-s0-022/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://cyberdelic.space/project/cyberdelic-os/curatorial-essays/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://cyberdelic.space/project/cyberdelic-os/curatorial-essays/a-world-that-continues/</loc><lastmod>2026-12-13</lastmod></url>
 </urlset>

@@ -1,0 +1,129 @@
+{
+  "id": "cyberdelic-os-fn-49",
+  "title": "The Question Changes",
+  "form": "field-note",
+  "release_id": "FN-S0-022",
+  "pages": [
+    "project/cyberdelic-os/field-notes/fn-49/",
+    "project/cyberdelic-os/fn-s0-022/"
+  ],
+  "source_path": "living-content/cyberdelic-os/fn-s0-022/v000001.md",
+  "source_sha256": "39933f4e17779c42ed63232fae4f25c82d28d444449e7eb491786b3c57dc4b2c",
+  "document_sha256": "39933f4e17779c42ed63232fae4f25c82d28d444449e7eb491786b3c57dc4b2c",
+  "text_sha256": "54a8a29d2d74c7524c37ebbcf0192c57832aa5d4d00cf66b70fddddf775ff188",
+  "reading_path": "audio/readings/54a8a29d2d74c7524c37ebbcf0192c57832aa5d4d00cf66b70fddddf775ff188.md",
+  "reading_sha256": "39933f4e17779c42ed63232fae4f25c82d28d444449e7eb491786b3c57dc4b2c",
+  "reading_length": 3555,
+  "audio_path": "audio/lewis/54a8a29d2d74c7524c37ebbcf0192c57832aa5d4d00cf66b70fddddf775ff188.mp3",
+  "voice": "bm_lewis",
+  "voice_name": "Lewis",
+  "speed": 1.0,
+  "audio_sha256": "ec68434f8bf2d5a1c181966ab95c611a7709796058c391e4e6f738ed36346d1a",
+  "audio_length": 2622572,
+  "duration_seconds": 218.46,
+  "chunks": [
+    {
+      "text": "The Question Changes",
+      "start": 0.0,
+      "duration": 2.3
+    },
+    {
+      "text": "A signpost for the book and the work around it",
+      "start": 2.48,
+      "duration": 3.725
+    },
+    {
+      "text": "Brad has walked through the mist and reached clearer air. The mountain has not become entirely visible. His position within it has changed.",
+      "start": 6.385,
+      "duration": 9.35
+    },
+    {
+      "text": "Something similar is happening to the book.",
+      "start": 15.915,
+      "duration": 3.5
+    },
+    {
+      "text": "For a while, its guiding question seemed to be what artificial intelligence was doing to imagination. That question remains, but another is becoming the centre of gravity:",
+      "start": 19.595,
+      "duration": 11.725
+    },
+    {
+      "text": "What is an artist for when neither making nor meaning belongs to the artist alone?",
+      "start": 31.5,
+      "duration": 5.675
+    },
+    {
+      "text": "AI is no longer the subject the book must continually explain or defend. It is one of the conditions through which an older question becomes newly urgent. What does an artist notice? What do they gather, arrange, refuse, make perceptible? What must remain possible in a culture for this work to continue?",
+      "start": 37.355,
+      "duration": 20.025
+    },
+    {
+      "text": "The paintings, films, field notes, interfaces, and unfinished studies begin to gather around that question. They do not each need to become a definitive statement. Together, they can make an attention developing through time visible. A study may disclose something a finished work conceals. An abandoned experiment may preserve the question that another work eventually learns to ask.",
+      "start": 57.56,
+      "duration": 24.75
+    },
+    {
+      "text": "The artist is not a solitary origin from which meaning flows unchanged. A whole life enters the making: technique, inheritance, longing, material resistance, the people and instruments through which a possibility becomes available. Then the work enters another life.",
+      "start": 82.49,
+      "duration": 18.1
+    },
+    {
+      "text": "The artist matters without owning the meaning.",
+      "start": 100.77,
+      "duration": 3.75
+    },
+    {
+      "text": "Intention gives the encounter a shape. It does not determine everything that can happen there. Sometimes the maker is the work’s first surprised reader. Sometimes a later audience discovers a relationship that the artist could not have known to place deliberately.",
+      "start": 104.7,
+      "duration": 16.725
+    },
+    {
+      "text": "The systems paintings make this tangible. Brad composes the conditions under which light moves, a figure breathes, or a gesture changes what becomes visible. He does not compose every person’s experience of those conditions. Openness is something carefully made, not simply something left unfinished.",
+      "start": 121.605,
+      "duration": 19.875
+    },
+    {
+      "text": "The book might proceed in the same spirit. Co-written passages can be reconsidered through the hand: placed, interrupted, layered, given silence. Hand-rendering need not certify that a human was present. It can become another stage of thinking. The page makes decisions that the sentence alone cannot.",
+      "start": 141.66,
+      "duration": 19.75
+    },
+    {
+      "text": "And the inquiry carries an ethical demand: room to explore without conclusions being approved in advance, alongside responsibility for what the exploration touches. Freedom and accountability need not cancel one another. Neither wonder nor refusal should become compulsory.",
+      "start": 161.59,
+      "duration": 18.8
+    },
+    {
+      "text": "There is also a future here, but not one the artist claims to predict. A work might make a possibility perceptible enough to approach. It might disclose a danger without declaring every path closed. It might hold a question at a scale where someone can find somewhere to stand.",
+      "start": 180.57,
+      "duration": 17.725
+    },
+    {
+      "text": "This is a signpost, not a settled manifesto.",
+      "start": 198.475,
+      "duration": 3.95
+    },
+    {
+      "text": "The task is not to see the whole future before everyone else. It is to make a position available from which someone else can see something new.",
+      "start": 202.605,
+      "duration": 9.05
+    },
+    {
+      "text": "The mist remains farther down the mountain. There is enough visibility for the next part of the walk.",
+      "start": 211.835,
+      "duration": 6.625
+    }
+  ],
+  "checks": {
+    "all_text_retained": true,
+    "mp3_decodes": true,
+    "finite_samples": true,
+    "peak": 0.6484950184822083,
+    "clipped_samples": 0
+  },
+  "model_revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "model_sha256": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4",
+  "voice_sha256": "b5204750dcba01029d2ac9cec17aec3b20a6d64073c579d694a23cb40effbd0e",
+  "sample_rate": 24000,
+  "offline_generation": true,
+  "custom_voice": false
+}

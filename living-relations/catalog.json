@@ -1,8 +1,8 @@
 {
   "schema": "https://cyberdelic.space/schemas/living-catalog-v1.json",
-  "version": "0.17",
-  "updated_at": "2026-11-12T20:12:07Z",
-  "count": 50,
+  "version": "0.18",
+  "updated_at": "2026-12-13T15:39:35Z",
+  "count": 52,
   "curation": {
     "office": "OFFICE-LIBRARIAN",
     "office_version": "0.1",
@@ -2273,6 +2273,110 @@
       "introduced_by": "human-authorized-fieldworks-publication",
       "last_tended_at": "2026-11-12T20:12:07Z",
       "uncertainty": "The themes are interpretive."
+    },
+    {
+      "id": "catalog:cyberdelic-os:fn-49",
+      "record_kind": "field-note",
+      "title": "The Question Changes",
+      "href": "project/cyberdelic-os/field-notes/fn-49/",
+      "summary": "On Cobble Hill Mountain with Leia, the question guiding the book changes. What is an artist for when neither making nor meaning belongs to the artist alone?",
+      "subjects": [
+        "authorship",
+        "artistic intention",
+        "imagination",
+        "systems painting"
+      ],
+      "search_terms": [
+        "FN-49",
+        "Field Note 49",
+        "FN-S0-022",
+        "A signpost for the book and the work around it",
+        "Cobble Hill Mountain",
+        "Vancouver Island",
+        "Brad Necyk",
+        "Leia",
+        "ChatGPT",
+        "artificial intelligence",
+        "AI and imagination",
+        "hand-rendering",
+        "artist and audience",
+        "the artist matters without owning the meaning"
+      ],
+      "questions": [
+        "What is an artist for when neither making nor meaning belongs to the artist alone?"
+      ],
+      "related": [
+        {
+          "id": "cyberdelic-os:ce-001",
+          "title": "A World That Continues",
+          "relation_type": "context",
+          "review_state": "proposed"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "living-content/cyberdelic-os/fn-s0-022/v000001.md",
+          "locator": "The artist matters without owning the meaning.; The page makes decisions that the sentence alone cannot.; The mist remains farther down the mountain."
+        }
+      ],
+      "epistemic_status": "strong",
+      "review_state": "model-proposed",
+      "introduced_by": "OFFICE-LIBRARIAN",
+      "last_tended_at": "2026-12-13T15:39:35Z",
+      "uncertainty": "The question guides a book in progress. Its formulation may change."
+    },
+    {
+      "id": "catalog:cyberdelic-os:ce-001",
+      "record_kind": "curatorial-essay",
+      "title": "A World That Continues",
+      "href": "project/cyberdelic-os/curatorial-essays/a-world-that-continues/",
+      "summary": "In Brad Necyk’s Walk, a figure crosses a landscape that keeps changing while we are away. What does it mean to witness a world that continues without us?",
+      "subjects": [
+        "systems painting",
+        "duration",
+        "walking meditation",
+        "generative art"
+      ],
+      "search_terms": [
+        "CE-001",
+        "Curatorial Essays",
+        "On Brad Necyk’s Walk, systems painting, and the cyberdelic imagination",
+        "Fieldworks",
+        "Ian Cheng",
+        "Emissaries",
+        "MoMA PS1",
+        "Thích Nhất Hạnh",
+        "Love Letter to the Earth",
+        "Richard Long",
+        "On Kawara",
+        "Hans Haacke",
+        "Jack Burnham",
+        "Vancouver Island",
+        "Leia",
+        "shared clock"
+      ],
+      "questions": [
+        "What can a viewer witness in a world that keeps going between visits?"
+      ],
+      "related": [
+        {
+          "id": "cyberdelic-os:fn-49",
+          "title": "The Question Changes",
+          "relation_type": "context",
+          "review_state": "proposed"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "living-content/cyberdelic-os/ce-001/v000001.md",
+          "locator": "One arrives in the middle of something already underway.; The landscape is imaginary, but the passage of time is not.; The work does not resent the visitor's absence."
+        }
+      ],
+      "epistemic_status": "strong",
+      "review_state": "model-proposed",
+      "introduced_by": "OFFICE-LIBRARIAN",
+      "last_tended_at": "2026-12-13T15:39:35Z",
+      "uncertainty": "A reconstructed curatorial draft. The account of the 2017 encounter with Emissaries is the artist’s recollection."
     }
   ]
 }

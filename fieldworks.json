@@ -535,6 +535,7 @@
       "source_sha256": "31ad60b822f64575c26b351206d4643892ccb3169a9104268c4660cfd88a4247",
       "source_length": 762,
       "href": "fieldworks/soft-signal/",
+      "offline_part": true,
       "poster": {
         "path": "fieldworks/images/soft-signal.jpg",
         "sha256": "0b71aa4d73c466ecec737898f4fca5aaa50f675e00effca0c6c9556b8c42aee8",
