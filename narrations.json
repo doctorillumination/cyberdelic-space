@@ -20877,6 +20877,439 @@
         "peak": 0.7847144603729248,
         "clipped_samples": 0
       }
+    },
+    {
+      "id": "cyberdelic-os-fn-50",
+      "title": "The Long Duration of an Afternoon",
+      "form": "field-note",
+      "release_id": "FN-S0-023",
+      "pages": [
+        "project/cyberdelic-os/field-notes/fn-50/",
+        "project/cyberdelic-os/fn-s0-023/"
+      ],
+      "source_path": "living-content/cyberdelic-os/fn-s0-023/v000001.md",
+      "source_sha256": "4be2188fb5a73a39809e780e511452ff8ea973c8c671933ad33b849992a01556",
+      "document_sha256": "4be2188fb5a73a39809e780e511452ff8ea973c8c671933ad33b849992a01556",
+      "text_sha256": "11bbd9bc78202a10ab571a2f3399ffe32d141d71fd2bfd43a6dab9f12d966755",
+      "reading_path": "audio/readings/11bbd9bc78202a10ab571a2f3399ffe32d141d71fd2bfd43a6dab9f12d966755.md",
+      "reading_sha256": "4be2188fb5a73a39809e780e511452ff8ea973c8c671933ad33b849992a01556",
+      "reading_length": 12842,
+      "audio_path": "audio/lewis/11bbd9bc78202a10ab571a2f3399ffe32d141d71fd2bfd43a6dab9f12d966755.mp3",
+      "voice": "bm_lewis",
+      "voice_name": "Lewis",
+      "speed": 1.0,
+      "audio_sha256": "4ca8a698c1d1e05be53cabb207328751553ae9d7344944b81d345c1a80aae73e",
+      "audio_length": 9925388,
+      "duration_seconds": 827.02,
+      "chunks": [
+        {
+          "text": "The Long Duration of an Afternoon",
+          "start": 0.0,
+          "duration": 3.225
+        },
+        {
+          "text": "A summary makes something smaller. A poem makes something smaller that can grow back. In computing, the deepest kind of compression isn't a shorter description of a thing. It's the shortest program that can generate it. Blake's four lines are that kind of program, and the computer they run on is you.",
+          "start": 3.405,
+          "duration": 18.85
+        },
+        {
+          "text": "That's why they felt like spells. You weren't reading about the state Blake was in. You were running it. The infinity isn't in the words on the wall, because the words are only the seed. The poem needs a nervous system to unfold in.",
+          "start": 22.435,
+          "duration": 15.05
+        },
+        {
+          "text": "It also gives you the Gnostic link. Gnosis is knowledge that can't be handed over as information. It has to happen in you. So a fact can be stored, but a poem has to be performed.",
+          "start": 37.665,
+          "duration": 11.875
+        },
+        {
+          "text": "And Blake's lines do the very thing they describe. They're a grain of sand with a world in it, about a world in a grain of sand.",
+          "start": 49.72,
+          "duration": 8.575
+        },
+        {
+          "text": "One place to be careful: \"poetry is the ultimate compression\" invites someone to say an equation is. I'd use that:",
+          "start": 58.475,
+          "duration": 8.65
+        },
+        {
+          "text": "\"Physics compresses the universe until you can predict it. Poetry compresses the universe until you can feel it.\"",
+          "start": 67.305,
+          "duration": 8.075
+        },
+        {
+          "text": "From a message Jason Silva sent me.",
+          "start": 75.56,
+          "duration": 3.325
+        },
+        {
+          "text": "I put the phone in my pocket and kept walking.",
+          "start": 79.065,
+          "duration": 3.55
+        },
+        {
+          "text": "I had read Jason’s message aloud to ChatGPT. A single sentence in the reply took me all the way back to an afternoon in Queens.",
+          "start": 82.795,
+          "duration": 9.675
+        },
+        {
+          "text": "One of the computers that Emissaries has been running on for the past nine years is you.",
+          "start": 92.65,
+          "duration": 6.2
+        },
+        {
+          "text": "I want to stay here for a little while.",
+          "start": 99.03,
+          "duration": 3.1
+        },
+        {
+          "text": "In August of 2017, I had just come out of an artist residency in rural Pennsylvania and was staying with my dad in Greenwich Village. We were going around New York looking at art. One afternoon we went out to MoMA PS1, where Ian Cheng was exhibiting his trilogy of live simulations, Emissaries .",
+          "start": 102.31,
+          "duration": 21.025
+        },
+        {
+          "text": "I remember the camera turning.",
+          "start": 123.515,
+          "duration": 2.875
+        },
+        {
+          "text": "It seems like such a small thing to have carried out of that room. There were entire ecologies of creatures in those projections, all kinds of complex behaviours unfolding in relationship to one another, and here I am, nine years later, trying to describe the sensation of a camera turning in a world where nobody appeared to be holding it.",
+          "start": 126.57,
+          "duration": 21.275
+        },
+        {
+          "text": "I knew something about making moving images. I had spent years building three-dimensional environments, putting cameras inside them, deciding where to look and for how long. I knew the strange intimacy of having been everywhere in a film before anybody else got there.",
+          "start": 148.025,
+          "duration": 16.8
+        },
+        {
+          "text": "And here I had the uncanny feeling that we had walked in on something.",
+          "start": 165.005,
+          "duration": 4.85
+        },
+        {
+          "text": "I could have stood there for another hour trying to figure out what kind of thing I was in the presence of. I remember feeling an almost painful longing to make something like this. I had absolutely no idea how.",
+          "start": 170.035,
+          "duration": 12.6
+        },
+        {
+          "text": "Then my dad and I went on with our day.",
+          "start": 182.815,
+          "duration": 3.375
+        },
+        {
+          "text": "Whenever I think about the infinite duration of those works, my imagination goes to what might have happened in the room after we left. Would the creatures go on about their lives? Would something extraordinary happen later that afternoon in the interval between one person leaving the gallery and another walking in?",
+          "start": 186.37,
+          "duration": 18.975
+        },
+        {
+          "text": "It had never occurred to me to follow the two people out the door.",
+          "start": 205.525,
+          "duration": 4.5
+        },
+        {
+          "text": "The first thing I wanted to make was a field.",
+          "start": 210.205,
+          "duration": 3.55
+        },
+        {
+          "text": "I had seen a little clip online of rolling agricultural land from the air. The way the trees gathered along the edges of those irregular plots of colour did something to me that I recognize from painting. I wanted to get in there and move things around. I wanted to find out how that image was put together by trying to make it.",
+          "start": 213.935,
+          "duration": 20.65
+        },
+        {
+          "text": "Somewhere in the process of working on the hills I began to want somebody on the path.",
+          "start": 234.765,
+          "duration": 5.7
+        },
+        {
+          "text": "I wish I could remember the precise moment I wanted him there. I can remember wanting the landscape. I can remember the pleasure of seeing him walk. Somewhere between those two memories, a little human figure entered the picture and changed what I was making.",
+          "start": 240.645,
+          "duration": 15.9
+        },
+        {
+          "text": "I wanted to follow him for a while.",
+          "start": 256.725,
+          "duration": 2.775
+        },
+        {
+          "text": "Eventually I wanted him to be able to walk forever.",
+          "start": 259.68,
+          "duration": 3.95
+        },
+        {
+          "text": "And there it was. That afternoon in Queens, coming up through the grass.",
+          "start": 263.81,
+          "duration": 5.225
+        },
+        {
+          "text": "When Jason sent me those words about Blake, my mind went almost immediately to the four letters of DNA. I found myself thinking about the extraordinary distances between scales in a living body. A sequence of bases, a strand of RNA, a protein folding into a shape on which some small part of my life depends. And here I am, all of this going on inside me, walking along thinking about a poem.",
+          "start": 269.215,
+          "duration": 25.575
+        },
+        {
+          "text": "How much of the world has to be present for a seed to do what it does?",
+          "start": 294.97,
+          "duration": 4.825
+        },
+        {
+          "text": "There is already a living cell. There is an almost inconceivably long history of life inside the operations of that cell. There is water. There is a particular temperature at which something can begin.",
+          "start": 299.975,
+          "duration": 13.125
+        },
+        {
+          "text": "What a great deal we leave out when we say that the tree is in the seed.",
+          "start": 313.28,
+          "duration": 4.75
+        },
+        {
+          "text": "And what a great deal we leave out when we say that the poem is in the words.",
+          "start": 318.21,
+          "duration": 5.1
+        },
+        {
+          "text": "I think about the word Hold in Blake’s “Auguries of Innocence.”",
+          "start": 323.49,
+          "duration": 5.1
+        },
+        {
+          "text": "Hold Infinity in the palm of your hand And Eternity in an hour.",
+          "start": 328.77,
+          "duration": 5.05
+        },
+        {
+          "text": "There is something so tender about giving the body an impossible instruction. Some small part of me goes ahead and tries. I can feel the slight cupping of the palm, the fingers coming in a little, the care I would take if somebody were about to place something very small and very much alive in my hand.",
+          "start": 334.0,
+          "duration": 18.7
+        },
+        {
+          "text": "Perhaps this is where I come closest to what Jason means by gnosis . There are things I can know only by undergoing some change in myself. The poem has enlisted my hand in a question about infinity.",
+          "start": 352.88,
+          "duration": 13.675
+        },
+        {
+          "text": "And I wonder how much of what I felt in Queens belonged to the particular person I was when I walked into that room. All those years of sitting alone in front of a computer trying to breathe life into an image. The exquisite frustration of waiting for a render. The longing to stay inside a world I had made for longer than the few minutes of film I could bring out of it.",
+          "start": 366.735,
+          "duration": 22.1
+        },
+        {
+          "text": "Cheng could have known very little about the life his work was entering. And how could Blake have known that one day I would be walking around with a small luminous rectangle in my pocket on which I could open a landscape with no appointed end?",
+          "start": 389.015,
+          "duration": 14.625
+        },
+        {
+          "text": "A compressed file has an original. A poem has a future.",
+          "start": 403.82,
+          "duration": 4.575
+        },
+        {
+          "text": "I used to dip the end of a wooden skewer into ink. I loved how fine a line I could draw with it. And I loved the sudden disproportion between the smallness of the point and the amount of ink that could come off it.",
+          "start": 408.575,
+          "duration": 13.575
+        },
+        {
+          "text": "Years later, working on Vellum , I found myself trying to explain ink to a large language model.",
+          "start": 422.33,
+          "duration": 7.1
+        },
+        {
+          "text": "How it gathers into a dark, impossibly fine band along one edge of a current. How a little of it gets caught and turns back on itself. How much farther apart the strands have to become before the eye lets go of them as individual lines and begins to see a wash.",
+          "start": 429.61,
+          "duration": 17.275
+        },
+        {
+          "text": "I would get partway through a description and realize I needed to look again.",
+          "start": 447.065,
+          "duration": 5.475
+        },
+        {
+          "text": "This is one of the great pleasures of my life right now. The effort to find language precise enough to make a thing appear keeps disclosing to me how much more there is to see.",
+          "start": 452.72,
+          "duration": 11.175
+        },
+        {
+          "text": "And somewhere in that intimacy, the language changes. I am still trying to find the right distance between the camera and the little man walking through the fields, only now I am wondering how far away I can get from a human being and still feel that I am keeping him company.",
+          "start": 464.075,
+          "duration": 16.925
+        },
+        {
+          "text": "What value do you enter for that distance?",
+          "start": 481.18,
+          "duration": 3.225
+        },
+        {
+          "text": "I get a little closer. I pull away. I watch him for a while.",
+          "start": 484.585,
+          "duration": 4.575
+        },
+        {
+          "text": "This is what I mean by systems painting .",
+          "start": 489.34,
+          "duration": 3.325
+        },
+        {
+          "text": "When I leave the studio, a decision I made about the way the camera moves can go on making these exquisitely small adjustments in the company of somebody I will never meet.",
+          "start": 492.845,
+          "duration": 11.2
+        },
+        {
+          "text": "The painter’s attention acquires a duration beyond the moment of its application.",
+          "start": 504.225,
+          "duration": 6.2
+        },
+        {
+          "text": "I keep returning to Heidegger’s sense of the work of art opening up a world and setting forth earth. What moves me about earth in this account is the way something can come so fully into presence and still keep something of itself in reserve. I know this feeling standing in front of a painting. I can get close enough to see the individual hairs of a brush recorded in a passage of paint. I can see exactly how the painter did it. Sometimes the mystery deepens at precisely that distance.",
+          "start": 510.605,
+          "duration": 28.6
+        },
+        {
+          "text": "I would love to make every line of Walk available to anyone who wants to go looking.",
+          "start": 539.385,
+          "duration": 5.825
+        },
+        {
+          "text": "I would love to sit down beside someone and see if we could find where the tenderness is.",
+          "start": 545.39,
+          "duration": 6.0
+        },
+        {
+          "text": "At any given moment, two people on opposite sides of the Earth can open Walk and find the same little figure coming around the same bend in the path. We have gone to considerable trouble to make this possible.",
+          "start": 551.57,
+          "duration": 13.525
+        },
+        {
+          "text": "I think of the two people who went out to Queens that afternoon.",
+          "start": 565.275,
+          "duration": 4.7
+        },
+        {
+          "text": "I have spent nine years finding out what I saw.",
+          "start": 570.155,
+          "duration": 3.75
+        },
+        {
+          "text": "I wonder what my dad saw.",
+          "start": 574.085,
+          "duration": 2.55
+        },
+        {
+          "text": "There is something here that I have been trying to get at for a long time through Cyberdelic OS and Common Frequency . How precious it is to have something in common to look at. How much room there can be between two people standing shoulder to shoulder in front of it. How, years later, one might turn to the other and ask a question whose answer could change the memory of the afternoon for both of them.",
+          "start": 576.815,
+          "duration": 24.625
+        },
+        {
+          "text": "There is a great deal of spaciousness in a shared world.",
+          "start": 601.62,
+          "duration": 4.0
+        },
+        {
+          "text": "Earlier this month, listening to a passage about On Kawara’s date paintings, I realized I could give my walker forty years of history by changing a number in the code.",
+          "start": 605.8,
+          "duration": 11.35
+        },
+        {
+          "text": "It bothered me how easy that would be.",
+          "start": 617.33,
+          "duration": 3.125
+        },
+        {
+          "text": "So I began working on An Archive of Days . Once a day, a small program will try to leave an inscription on Ethereum. A date, an elapsed duration, a distance, a position in the world. A few particulars of the walk, publicly readable beside the living painting. There will be no day for sale.",
+          "start": 620.635,
+          "duration": 19.7
+        },
+        {
+          "text": "If the opportunity passes and the inscription fails, that day will remain blank.",
+          "start": 640.515,
+          "duration": 6.0
+        },
+        {
+          "text": "I think of all the days of my life I would be unable to account for if someone asked me what I did that morning, where I went in the afternoon, whom I loved and how I let them know.",
+          "start": 646.695,
+          "duration": 11.35
+        },
+        {
+          "text": "I would hate to lose a single one of those days.",
+          "start": 658.225,
+          "duration": 3.625
+        },
+        {
+          "text": "The painting can calculate a century of walking in an afternoon. To make a century of these small, contemporaneous marks, we will have to wait a century.",
+          "start": 662.03,
+          "duration": 10.325
+        },
+        {
+          "text": "I seem to have fallen in love with two quite different capacities of this medium. How much time can be folded into a few lines of language. How faithfully a few lines of language can be made to wait for time to pass.",
+          "start": 672.535,
+          "duration": 13.275
+        },
+        {
+          "text": "For a while now I have been feeling a sadness around the extraordinary abundance of things we can make. I have felt it most acutely in the company of beautiful things. I can feel myself hurrying through them. Even in my own studio, showing someone a work I have been completely immersed in, I catch myself reaching for the next one while they are still looking.",
+          "start": 685.99,
+          "duration": 21.2
+        },
+        {
+          "text": "I am beginning to wonder what would happen if I left my hand where it was.",
+          "start": 707.37,
+          "duration": 4.95
+        },
+        {
+          "text": "There is a part of me that would like to go back to that gallery and watch my dad and me for a few minutes. I would like to see how long we actually stood there. Which of us wandered over to the next projection first. Whether we talked much. Whether, on the way out, I turned around for one last look.",
+          "start": 712.5,
+          "duration": 17.675
+        },
+        {
+          "text": "I doubt there was much to see.",
+          "start": 730.355,
+          "duration": 2.775
+        },
+        {
+          "text": "How would you recognize, watching somebody look at a work of art, that an event had begun in them that would take nine years to become visible?",
+          "start": 733.31,
+          "duration": 9.05
+        },
+        {
+          "text": "And why would I imagine, simply because I can see him now, that the little man walking through the fields is the end of it?",
+          "start": 742.54,
+          "duration": 7.55
+        },
+        {
+          "text": "I remember a morning on Vancouver Island after a great storm. The cedars were still letting go of the rain in enormous drops that landed on my head. Leia and I came to the place on the trail where we usually turn around. She wanted to keep going. I remember thinking, You know what? Today we’re in no rush.",
+          "start": 750.27,
+          "duration": 19.475
+        },
+        {
+          "text": "We went all the way to the top.",
+          "start": 769.925,
+          "duration": 2.525
+        },
+        {
+          "text": "I think of Thích Nhất Hạnh’s Love Letter to the Earth , of the possibility of kissing the Earth with the soles of our feet. I think of the thousands of times I have set my foot down on that mountain since I first encountered his writing. Every so often, in the middle of an otherwise entirely ordinary stride, I remember.",
+          "start": 772.63,
+          "duration": 22.65
+        },
+        {
+          "text": "For the length of a step, the whole quality of the contact changes.",
+          "start": 795.46,
+          "duration": 4.75
+        },
+        {
+          "text": "I suppose if you wanted to know where the poem was just then, you would have to look in the very small space between the sole of my foot and the Earth.",
+          "start": 800.39,
+          "duration": 9.0
+        },
+        {
+          "text": "Cyberdelic OS · Living field note · December 25, 2026 Written in the voice of Brad Necyk in conversation with ChatGPT. Opening passage shared by Jason Silva. Lines from William Blake’s “Auguries of Innocence.”",
+          "start": 809.57,
+          "duration": 17.45
+        }
+      ],
+      "checks": {
+        "all_text_retained": true,
+        "mp3_decodes": true,
+        "finite_samples": true,
+        "peak": 0.7011681199073792,
+        "clipped_samples": 0
+      }
     }
   ],
   "playlists": [
@@ -21074,6 +21507,11 @@
       "path": "audio-bundles/lewis-32.zip",
       "length": 19152294,
       "sha256": "7e9ef88eb75ab8298d92c05a915cdba0d1591fe4181cce4252164ec5fab1d540"
+    },
+    {
+      "path": "audio-bundles/lewis-33.zip",
+      "length": 9925646,
+      "sha256": "4860a95d50318c8f1b952410e108995fdc1994be311f643eb583df436db0a8e7"
     }
   ]
 }

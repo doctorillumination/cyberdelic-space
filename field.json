@@ -1,5 +1,5 @@
 {
-  "count": 23,
+  "count": 24,
   "items": [
     {
       "chain_evidence": {
@@ -582,6 +582,31 @@
       "version": 1,
       "version_label": "0.1",
       "version_sha256": "f1b7de09eddf26e3e84e35364fa683378004269b17f952dfd0b2e5d71958deb5"
+    },
+    {
+      "authorship_note": "Written in the voice of Brad Necyk in conversation with ChatGPT.",
+      "chain_evidence": {
+        "inscription_id": null,
+        "network": null,
+        "state": "living",
+        "verified": false
+      },
+      "content_length": 12842,
+      "content_path": "living-content/cyberdelic-os/fn-s0-023/v000001.md",
+      "content_sha256": "4be2188fb5a73a39809e780e511452ff8ea973c8c671933ad33b849992a01556",
+      "content_type": "text/markdown;charset=utf-8",
+      "maturity": "proposed",
+      "metadata_sha256": null,
+      "project_slug": "cyberdelic-os",
+      "published_at": "2026-12-25T12:52:49-07:00",
+      "release_id": "FN-S0-023",
+      "series_slug": "field-notes",
+      "territory": "field",
+      "title": "The Long Duration of an Afternoon",
+      "version": 1,
+      "version_label": "0.1",
+      "version_sha256": "4be2188fb5a73a39809e780e511452ff8ea973c8c671933ad33b849992a01556",
+      "author": "Brad Necyk in conversation with ChatGPT"
     }
   ],
   "schema": "https://cyberdelic.space/schemas/living-index-v1.json",
