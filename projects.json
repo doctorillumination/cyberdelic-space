@@ -6,7 +6,7 @@
       "inscription_ids": [
         "f6e686a1a1884e924e350539ad686aaa0180f5c219048df8cf97e69101339aefi0"
       ],
-      "publication_count": 43,
+      "publication_count": 44,
       "release_ids": [
         "FN-S0-001",
         "FN-S0-002",
@@ -49,7 +49,8 @@
         "FN-S0-020",
         "FN-S0-021",
         "FN-S0-022",
-        "CE-001"
+        "CE-001",
+        "FN-S0-023"
       ],
       "series": [
         {

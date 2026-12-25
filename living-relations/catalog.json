@@ -1,8 +1,8 @@
 {
   "schema": "https://cyberdelic.space/schemas/living-catalog-v1.json",
-  "version": "0.18",
-  "updated_at": "2026-12-13T15:39:35Z",
-  "count": 52,
+  "version": "0.19",
+  "updated_at": "2026-12-25T19:53:43Z",
+  "count": 53,
   "curation": {
     "office": "OFFICE-LIBRARIAN",
     "office_version": "0.1",
@@ -2377,6 +2377,68 @@
       "introduced_by": "OFFICE-LIBRARIAN",
       "last_tended_at": "2026-12-13T15:39:35Z",
       "uncertainty": "A reconstructed curatorial draft. The account of the 2017 encounter with Emissaries is the artist’s recollection."
+    },
+    {
+      "id": "catalog:cyberdelic-os:fn-50",
+      "record_kind": "field-note",
+      "title": "The Long Duration of an Afternoon",
+      "href": "project/cyberdelic-os/field-notes/fn-50/",
+      "summary": "In 2017, Brad Necyk and his father went to Queens to see Ian Cheng’s Emissaries. Nine years later, a message about William Blake brings that afternoon back.",
+      "subjects": [
+        "systems painting",
+        "duration",
+        "poetry",
+        "memory",
+        "shared attention"
+      ],
+      "search_terms": [
+        "FN-50",
+        "Field Note 50",
+        "FN-S0-023",
+        "Brad Necyk",
+        "ChatGPT",
+        "Jason Silva",
+        "William Blake",
+        "Auguries of Innocence",
+        "compression",
+        "gnosis",
+        "Ian Cheng",
+        "Emissaries",
+        "MoMA PS1",
+        "Queens",
+        "Walk",
+        "Vellum",
+        "Common Frequency",
+        "An Archive of Days",
+        "On Kawara",
+        "Heidegger",
+        "Thích Nhất Hạnh",
+        "Love Letter to the Earth",
+        "Vancouver Island",
+        "Leia"
+      ],
+      "questions": [
+        "How would you recognize, watching somebody look at a work of art, that an event had begun in them that would take nine years to become visible?"
+      ],
+      "related": [
+        {
+          "id": "cyberdelic-os:ce-001",
+          "title": "A World That Continues",
+          "relation_type": "context",
+          "review_state": "proposed"
+        }
+      ],
+      "evidence": [
+        {
+          "source": "living-content/cyberdelic-os/fn-s0-023/v000001.md",
+          "locator": "I remember the camera turning.; A compressed file has an original. A poem has a future.; I wonder what my dad saw."
+        }
+      ],
+      "epistemic_status": "strong",
+      "review_state": "model-proposed",
+      "introduced_by": "OFFICE-LIBRARIAN",
+      "last_tended_at": "2026-12-25T19:53:43Z",
+      "uncertainty": "The artist recalls a visit to MoMA PS1 in 2017. An Archive of Days is described as a work in progress."
     }
   ]
 }

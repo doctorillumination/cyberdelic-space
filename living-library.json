@@ -1702,6 +1702,28 @@
       ],
       "register": "essay",
       "rationale": "A reading of Walk and systems painting connects Ian Cheng’s Emissaries at MoMA PS1 with Richard Long, On Kawara, Hans Haacke, Jack Burnham, Thích Nhất Hạnh and walking meditation. The artist’s walks with Leia on Vancouver Island return as a question about duration and looking."
+    },
+    {
+      "id": "cyberdelic-os-fn-50",
+      "release_id": "FN-S0-023",
+      "label": "FN-50 · PROPOSED",
+      "title": "The Long Duration of an Afternoon",
+      "href": "project/cyberdelic-os/field-notes/fn-50/",
+      "author": "Brad Necyk in conversation with ChatGPT",
+      "date": "2026-12-25",
+      "form": "field-note",
+      "excerpt": "In 2017, Brad Necyk and his father went to Queens to see Ian Cheng’s Emissaries. Nine years later, a message about William Blake brings that afternoon back.",
+      "themes": [
+        "art",
+        "attention",
+        "memory",
+        "embodiment",
+        "poetry",
+        "time",
+        "imagination"
+      ],
+      "register": "field-meditation",
+      "rationale": "A camera turning at MoMA PS1, a figure walking through fields and a line of Blake trace how an encounter with art can keep unfolding in the person who saw it."
     }
   ]
 }
